@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    < title>Impresiones 3D | Piezas Personalizadas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1f2933, #111827);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #2563eb;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #111827;
+        }
+
+        .services, .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1f2933;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            color: #16a34a;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Impresiones 3D Profesionales</h1>
+    <p>Piezas personalizadas, prototipos y repuestos a medida</p>
+    <a class="btn" href="#contacto">Solicitar presupuesto</a>
+</header>
+
+<section>
+    <h2>🛠️ Servicios</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Impresión 3D</h3>
+            <p>Piezas en PLA, PETG y ABS con alta precisión.</p>
+        </div>
+        <div class="card">
+            <h3>Diseño 3D</h3>
+            <p>Modelado personalizado según tus necesidades.</p>
+        </div>
+        <div class="card">
+            <h3>Prototipos</h3>
+            <p>Ideal para pruebas, productos y proyectos.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>📦 Productos Destacados</h2>
+    <div class="products">
+        <div class="card">
+            <h3>Soporte para celular</h3>
+            <p>Resistente y ajustable</p>
+            <div class="price">$10</div>
+        </div>
+        <div class="card">
+            <h3>Piezas mecánicas</h3>
+            <p>Repuestos personalizados</p>
+            <div class="price">Desde $15</div>
+        </div>
+        <div class="card">
+            <h3>Llaveros 3D</h3>
+            <p>Diseños únicos y personalizados</p>
+            <div class="price">$5</div>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>📞 Contacto</h2>
+    <div class="card">
+        <p>📧 Email: contacto@impresiones3d.com</p>
+        <p>📱 WhatsApp: +34 600 000 000</p>
+        <p>📍 Envíos a todo el país</p>
+        <a class="btn" href="https://wa.me/34600000000" target="_blank">Hablar por WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Impresiones 3D</p>
+    <p>Calidad | Precisión | Personalización</p>
+</footer>
+
+</body>
+</html>
